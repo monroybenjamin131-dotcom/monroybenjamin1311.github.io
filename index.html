@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Financiero</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>💰 Dashboard Financiero</h1>
+
+  <!-- Dinero Total -->
+  <section id="dinero-total">
+    <h2>Dinero Total Disponible</h2>
+    <p id="total-general">Total: 0 Bs</p>
+    <canvas id="graficoEvolucion"></canvas>
+  </section>
+
+  <!-- Dinero en Efectivo -->
+  <section id="efectivo">
+    <h2>Dinero en Efectivo</h2>
+    <p id="saldo-efectivo">Saldo actual: 0 Bs</p>
+    <button onclick="registrarEfectivo(100)">Registrar +100 Bs</button>
+    <button onclick="registrarEfectivo(-50)">Registrar -50 Bs</button>
+  </section>
+
+  <!-- Ingresos del Día -->
+  <section id="ingresos-dia">
+    <h2>Ingresos del Día</h2>
+    <p id="ingresos-total">Total: 0 Bs</p>
+    <button onclick="registrarIngreso(200)">Registrar ingreso de 200 Bs</button>
+  </section>
+
+  <!-- Gastos del Día -->
+  <section id="gastos-dia">
+    <h2>Gastos del Día</h2>
+    <p id="gastos-total">Total: 0 Bs</p>
+    <button onclick="registrarGasto(80)">Registrar gasto de 80 Bs</button>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
